@@ -1,0 +1,4 @@
+Oak Fruit
+Pine Decorative true
+Maple Decorative false
+test Decorative false
